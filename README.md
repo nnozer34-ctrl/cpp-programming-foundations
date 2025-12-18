@@ -1,12 +1,15 @@
 # C++ Programming Foundations
 
-This repository represents my foundation in C++ programming as a Computer Engineering student.
+This repository demonstrates my commitment to building a strong and disciplined foundation in C++ programming as a Computer Engineering student.
 
-## Focus Areas
-- Core C++ syntax and logic
-- Loops and conditional structures
-- Arrays and matrix operations
-- Basic algorithmic thinking
+It contains structured C++ implementations focused on logical thinking, problem solving, and clean code practices. Each file represents a step toward mastering core programming concepts required for real-world software development.
 
-## Objective
-To build a strong and clean programming foundation through consistent practice and structured problem solving.
+## Core Competencies
+- C++ programming fundamentals
+- Control flow and conditional logic
+- Loop-based problem solving
+- Array and matrix operations
+- Algorithmic thinking and code clarity
+
+## Purpose
+To establish a solid programming base that supports long-term growth in software engineering and prepares me for future technical roles.
